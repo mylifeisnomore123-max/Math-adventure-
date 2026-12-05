@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffc933"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><title>গণিত অ্যাডভেঞ্চার – SSC ২০২৭</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Baloo+Da+2:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f7ff;--grid:#cfe0fb;--card:#fff;--ink:#16224d;--mut:#5b668f;--pri:#3a5bff;--ok:#12a066;--bad:#e03c4b;--gold:#ffc933;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1530;--grid:#1d2954;--card:#18204a;--ink:#eaf0ff;--mut:#9aa6d6;--pri:#7d96ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1530;--grid:#1d2954;--card:#18204a;--ink:#eaf0ff;--mut:#9aa6d6;--pri:#7d96ff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:500 17px/1.6 'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
+.w{max-width:720px;margin:0 auto;padding:18px 16px 40px}
+h1,h2,.ch b{font-family:'Baloo Da 2','Hind Siliguri',sans-serif;line-height:1.25;margin:0}
+.box{background:var(--card);border:2.5px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink)}
+.hero{padding:20px;margin-bottom:22px;background:var(--gold);color:#16224d}
+.hero h1{font-size:2rem;font-weight:800}
+.hero p{margin:4px 0 12px;font-weight:600}
+.hero span{display:inline-block;background:#fff;border:2px solid #16224d;border-radius:99px;padding:2px 14px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--pri);outline-offset:3px}
+.ch{padding:14px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .12s,box-shadow .12s}
+.ch:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+.ch i{font-style:normal;font-size:2.2rem}
+.ch small{color:var(--mut);font-weight:600}
+.ch b{font-size:1.1rem}
+.ch span{letter-spacing:2px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.x{width:40px;height:40px;border-radius:12px;font-weight:700;flex:none}
+.bar{flex:1;height:16px;border:2.5px solid var(--ink);border-radius:99px;background:var(--card);overflow:hidden}
+.bar u{display:block;height:100%;background:var(--pri);transition:width .4s}
+.chip{display:inline-block;margin-bottom:10px;padding:2px 14px;border:2px solid var(--ink);border-radius:99px;background:var(--gold);color:#16224d;font-weight:700}
+.q{padding:18px;margin-bottom:6px}
+.q h2{font-size:1.35rem;font-weight:700}
+.op{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:12px 14px;text-align:left;font-size:1.1rem;transition:transform .12s}
+.op:hover{transform:translateX(3px)}
+.op em{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid var(--ink);font-style:normal;font-weight:700}
+.op.ok{background:var(--ok);color:#fff}
+.op.bad{background:var(--bad);color:#fff;animation:sk .3s}
+.op:disabled{cursor:default;transform:none}
+@keyframes sk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fb{margin-top:16px;padding:14px 16px}
+.fb.g{border-color:var(--ok)}.fb.r{border-color:var(--bad)}
+.fb p{margin:4px 0 10px}
+.go{padding:8px 22px;border:2.5px solid var(--ink);border-radius:12px;background:var(--pri);color:#fff;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.end{text-align:center;padding:26px 16px}
+.end .st{font-size:3rem;letter-spacing:6px}
+.end .go{margin:6px}
+.end .h{background:var(--card);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.in{width:100%;margin:10px 0 0;padding:10px 12px;font:inherit;color:var(--ink);background:var(--bg);border:2.5px solid var(--ink);border-radius:12px}
+select{font:inherit;margin:10px 8px 0 0;padding:8px;color:var(--ink);background:var(--bg);border:2.5px solid var(--ink);border-radius:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0}
+.cq{margin-top:12px}.cq .go{margin-top:8px}
+.ans{margin-top:8px;padding:6px 12px;border-left:4px solid var(--pri)}
+.who{margin:-10px 0 18px;font-weight:600;color:var(--mut)}
+.go.h{background:var(--card);color:var(--ink)}
+.hero .go{margin-left:6px;padding:2px 12px}
+.cf{position:fixed;top:45%;font-size:1.6rem;pointer-events:none;animation:fly 1.2s ease-out forwards}@keyframes fly{to{transform:translateY(-240px) rotate(220deg);opacity:0}}</style></head><body><div class="w" id="app"></div>
+<script>
+const D=[
+{n:2,t:"সেট ও ফাংশন",e:"🧩",q:[
+["A={2,3,4}, B={1,2} হলে A×B সেটের উপাদান সংখ্যা কত?","6","5","8","9","|A|=3, |B|=2 তাই |A×B|=3×2=6।"],
+["A সেটের উপাদান ৩টি হলে পাওয়ার সেট P(A) এর উপাদান সংখ্যা কত?","8","6","9","3","P(A) এর উপাদান সংখ্যা 2ⁿ=2³=8।"],
+["f(x)=x²+5x−3 হলে f(−1) এর মান কত?","−7","−1","3","7","f(−1)=1−5−3=−7।"],
+["A={1,2}, B={2,5} হলে P(A∩B) এর সদস্য সংখ্যা কত?","2","1","3","8","A∩B={2}, উপাদান ১টি; তাই P(A∩B) এ 2¹=2টি সদস্য।"],
+["f(x)=(4x−7)/(2x−4) হলে f(−1/2) এর মান কত?","9/5","5/9","−9/5","−5/9","লব: 4(−½)−7=−9; হর: 2(−½)−4=−5; মান 9/5।"]]},
+{n:3,t:"বীজগাণিতিক রাশি",e:"🔢",q:[
+["x+1/x=3 হলে x²+1/x² এর মান কত?","7","5","9","11","(x+1/x)²=x²+1/x²+2 ⇒ 9=x²+1/x²+2 ⇒ মান 7।"],
+["9x²+16y² এর সাথে কত যোগ করলে যোগফল পূর্ণবর্গ হবে?","24xy","6xy","12xy","144xy","(3x+4y)²=9x²+24xy+16y²; তাই 24xy।"],
+["একটি খাতা 36 টাকায় বিক্রয়ে যত ক্ষতি হয়, 72 টাকায় বিক্রয়ে তার দ্বিগুণ লাভ হয়। ক্রয়মূল্য কত?","48 টাকা","44 টাকা","52 টাকা","54 টাকা","ক্রয়মূল্য c: 72−c=2(c−36) ⇒ 3c=144 ⇒ c=48।"],
+["শতকরা বার্ষিক 5 টাকা সরল মুনাফায় কত টাকা 12 বছরে সবৃদ্ধিমূল 1280 টাকা হবে?","800 টাকা","700 টাকা","750 টাকা","850 টাকা","P(1+5×12/100)=1.6P=1280 ⇒ P=800।"],
+["x+1/x=√3 হলে x³+1/x³ এর মান কত?","0","√3","3√3","3","x³+1/x³=(x+1/x)³−3(x+1/x)=3√3−3√3=0।"]]},
+{n:7,t:"ব্যবহারিক জ্যামিতি",e:"📐",q:[
+["সমকোণী ত্রিভুজের সূক্ষ্মকোণ দুটি কোন ক্ষেত্রে ত্রিভুজ অঙ্কন সম্ভব?","40° ও 50°","60° ও 36°","30° ও 70°","80° ও 20°","সমকোণী ত্রিভুজে সূক্ষ্মকোণ দুটির যোগফল 90° হতে হবে।"],
+["রম্বসের পরিসীমা 13 সেমি হলে এক বাহুর দৈর্ঘ্য কত?","3.25 সেমি","4.5 সেমি","6.5 সেমি","2.6 সেমি","রম্বসের চার বাহু সমান: 13÷4=3.25।"],
+["চতুর্ভুজ আঁকতে সর্বনিম্ন কয়টি স্বাধীন তথ্য দরকার?","5টি","3টি","4টি","6টি","চতুর্ভুজ অঙ্কনে সাধারণত 5টি স্বাধীন তথ্য লাগে।"],
+["ত্রিভুজের দুই বাহু 4 সেমি ও 5 সেমি হলে কোনটি তৃতীয় বাহু হতে পারে না?","9 সেমি","3 সেমি","5 সেমি","6 সেমি","দুই বাহুর যোগফল তৃতীয় বাহু থেকে বড় হতে হয়; 4+5=9, তাই 9 সম্ভব নয়।"],
+["রম্বসের বাহু 5 সেমি ও একটি কর্ণ 6 সেমি হলে অপর কর্ণ কত?","8 সেমি","4 সেমি","6 সেমি","10 সেমি","কর্ণ দুটি পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে; অর্ধ-কর্ণ √(5²−3²)=4, তাই কর্ণ 8।"]]},
+{n:8,t:"বৃত্ত",e:"⭕",q:[
+["বৃত্তের অধিচাপে অন্তর্লিখিত কোণ কী ধরনের কোণ?","সূক্ষ্মকোণ","স্থূলকোণ","সমকোণ","পূরককোণ","অধিচাপে অন্তর্লিখিত কোণ কেন্দ্রস্থ কোণের অর্ধেক, তাই সূক্ষ্মকোণ।"],
+["অর্ধবৃত্তস্থ কোণ কত ডিগ্রি?","90°","60°","120°","180°","অর্ধবৃত্তস্থ কোণ সর্বদা এক সমকোণ।"],
+["বৃত্তের কেন্দ্রস্থ কোণ 108° হলে ওই চাপের উপর বৃত্তস্থ কোণ কত?","54°","126°","72°","108°","বৃত্তস্থ কোণ কেন্দ্রস্থ কোণের অর্ধেক: 108°÷2=54°।"],
+["দুটি বৃত্তের ব্যাসার্ধ 5 সেমি ও 3 সেমি। বহিঃস্পর্শ করলে কেন্দ্রদ্বয়ের দূরত্ব কত?","8 সেমি","2 সেমি","4 সেমি","15 সেমি","বহিঃস্পর্শে কেন্দ্রদ্বয়ের দূরত্ব=ব্যাসার্ধের যোগফল=5+3=8।"],
+["বহিঃস্থ বিন্দু P থেকে O কেন্দ্রের বৃত্তে PA ও PB স্পর্শক। ∠APB=60° হলে ∠AOB কত?","120°","60°","90°","150°","স্পর্শক ও ব্যাসার্ধ লম্ব: 90°+90°+60°+∠AOB=360° ⇒ ∠AOB=120°।"]]},
+{n:9,t:"ত্রিকোণমিতিক অনুপাত",e:"📏",q:[
+["cosθ=1/2 হলে cotθ এর মান কত? (θ সূক্ষ্মকোণ)","1/√3","1","√3","2","cosθ=1/2 ⇒ θ=60°; cot60°=1/√3।"],
+["0°≤θ≤90° এর জন্য sinθ এর সর্বোচ্চ মান কত?","1","0","1/2","−1","θ=90° এ sinθ=1, এটিই সর্বোচ্চ।"],
+["tan3A=√3 হলে A এর মান কত?","20°","45°","30°","15°","tan60°=√3 ⇒ 3A=60° ⇒ A=20°।"],
+["sin60°cos30°+cos60°sin30° এর মান কত?","1","1/2","3/4","0","3/4+1/4=1 (অর্থাৎ sin90°)।"],
+["2cos²θ+3sinθ−3=0 হলে θ (সূক্ষ্মকোণ) এর মান কত?","30°","45°","60°","90°","cos²θ=1−sin²θ বসিয়ে (2sinθ−1)(sinθ−1)=0; sinθ=1/2 ⇒ θ=30° (sinθ=1 হলে θ=90°, যা সূক্ষ্মকোণ নয়)।"]]},
+{n:11,t:"অনুপাত ও সমানুপাত",e:"⚖️",q:[
+["a, b, c ক্রমিক সমানুপাতী হলে নিচের কোনটি সঠিক?","b²=ac","a²=bc","ab=bc","a=bc","ক্রমিক সমানুপাতে a:b=b:c ⇒ b²=ac।"],
+["বর্গক্ষেত্রের বাহু দ্বিগুণ করলে ক্ষেত্রফল কত গুণ হয়?","4 গুণ","2 গুণ","3 গুণ","6 গুণ","(2a)²=4a²।"],
+["a:b=2:3 এবং b:c=4:5 হলে a:b:c কত?","8:12:15","2:3:5","6:12:20","8:6:5","3 ও 4 এর ল.সা.গু. 12; a:b=8:12 এবং b:c=12:15।"],
+["বর্গক্ষেত্রের প্রতি বাহু 10% বৃদ্ধি পেলে ক্ষেত্রফল শতকরা কত বৃদ্ধি পায়?","21%","10%","20%","22%","(1.1a)²=1.21a²; বৃদ্ধি 0.21a², অর্থাৎ 21%।"],
+["দুটি সংখ্যার অনুপাত 5:7 এবং ল.সা.গু. 245 হলে ছোট সংখ্যাটি কত?","35","25","45","49","সংখ্যা 5k, 7k; ল.সা.গু.=35k=245 ⇒ k=7; ছোট সংখ্যা 35।"]]},
+{n:16,t:"পরিমিতি",e:"🧊",q:[
+["সামান্তরিকের দুটি সন্নিহিত বাহু 7 সেমি ও 5 সেমি হলে পরিসীমার অর্ধেক কত?","12 সেমি","20 সেমি","24 সেমি","28 সেমি","পরিসীমা=2(7+5)=24; অর্ধেক=12।"],
+["ঘনকের ধার 4 সেমি হলে সমগ্রতলের ক্ষেত্রফল কত?","96 বর্গ সেমি","64 বর্গ সেমি","80 বর্গ সেমি","128 বর্গ সেমি","6a²=6×16=96।"],
+["বেলনের ভূমির ব্যাসার্ধ 7 সেমি, উচ্চতা 10 সেমি হলে আয়তন কত? (π=22/7)","1540 ঘন সেমি","440 ঘন সেমি","1078 ঘন সেমি","3080 ঘন সেমি","πr²h=(22/7)×49×10=1540।"],
+["আয়তাকার ঘনবস্তুর দৈর্ঘ্য 12, প্রস্থ 9, উচ্চতা 8 মিটার হলে কর্ণ কত?","17 মিটার","15 মিটার","16 মিটার","18 মিটার","কর্ণ=√(12²+9²+8²)=√289=17।"],
+["রম্বসের কর্ণ দুটি 12 সেমি ও 16 সেমি হলে পরিসীমা কত?","40 সেমি","28 সেমি","48 সেমি","56 সেমি","অর্ধ-কর্ণ 6 ও 8; বাহু=√(36+64)=10; পরিসীমা=4×10=40।"]]},
+{n:17,t:"পরিসংখ্যান",e:"📊",q:[
+["2, 3, 3, 5, 3, 7 উপাত্তের প্রচুরক কত?","3","2","5","7","সবচেয়ে বেশিবার (3 বার) এসেছে 3; তাই প্রচুরক 3।"],
+["4, 6, 8, 10, 12 এর গড় কত?","8","6","7","9","(4+6+8+10+12)÷5=40÷5=8।"],
+["3, 7, 5, 9, 11, 13 এর মধ্যক কত?","8","7","9","10","সাজালে 3, 5, 7, 9, 11, 13; মাঝের দুই পদ 7 ও 9, গড় 8।"],
+["শ্রেণি 41–50 এর মধ্যমান কত?","45.5","44","45","46","(41+50)÷2=45.5।"],
+["প্রচুরক নির্ণয়ে L=40, f₁=3, f₂=5, h=8 হলে প্রচুরক কত?","43","41","42","44","প্রচুরক=L+f₁/(f₁+f₂)×h=40+3/8×8=43।"]]}
+];
+const X={
+2:{s:[["f(x)=3x−2 হলে f(4) এর মান কত?","10","f(4)=3×4−2=10।"]],c:["f(x)=(2x+1)/(2x−1)",[["ক","f(0) এর মান কত?","−1"],["খ","f(x) এর ডোমেন কী?","x≠1/2 (শুধু x=1/2 বাদে সকল বাস্তব সংখ্যা)"],["গ","f(1)×f(−1) এর মান নির্ণয় করো।","f(1)=3, f(−1)=1/3; গুণফল=1"],["ঘ","f(x)=x হলে সমীকরণটি গঠন করো।","2x+1=x(2x−1) ⇒ 2x²−3x−1=0"]]]},
+3:{s:[["a+b=5, ab=6 হলে a²+b² এর মান কত?","13","a²+b²=(a+b)²−2ab=25−12=13।"]],c:["x+1/x=4",[["ক","x²+1/x² এর মান কত?","16−2=14"],["খ","x³+1/x³ এর মান কত?","4³−3×4=52"],["গ","(x−1/x)² এর মান কত?","(x+1/x)²−4=12"],["ঘ","x⁴+1/x⁴ এর মান কত?","14²−2=194"]]]},
+7:{s:[["ত্রিভুজের দুই বাহু 7 সেমি ও 10 সেমি হলে তৃতীয় বাহু সর্বোচ্চ কত পূর্ণসংখ্যা সেমি হতে পারে?","16","তৃতীয় বাহু<7+10=17, তাই সর্বোচ্চ পূর্ণসংখ্যা 16।"]],c:["রম্বস ABCD এর বাহু 5 সেমি ও কর্ণ AC=6 সেমি",[["ক","রম্বসের পরিসীমা কত?","4×5=20 সেমি"],["খ","কর্ণ BD এর দৈর্ঘ্য কত?","অর্ধ-কর্ণ √(25−9)=4, তাই BD=8 সেমি"],["গ","রম্বসের ক্ষেত্রফল কত?","½×6×8=24 বর্গ সেমি"],["ঘ","অঙ্কনের ধাপ লেখো।","AC=6 আঁকি; A ও C কেন্দ্রে 5 সেমি ব্যাসার্ধে চাপ আঁকলে B, D পাওয়া যায়; AB, BC, CD, DA যোগ করি।"]]]},
+8:{s:[["বৃত্তস্থ কোণ 35° হলে একই চাপের কেন্দ্রস্থ কোণ কত ডিগ্রি?","70","কেন্দ্রস্থ কোণ=2×35°=70°।"]],c:["O কেন্দ্রের বৃত্তে A, B, C বিন্দু; ∠ACB=40°",[["ক","কেন্দ্রস্থ ও বৃত্তস্থ কোণের সম্পর্ক কী?","একই চাপের উপর কেন্দ্রস্থ কোণ=2×বৃত্তস্থ কোণ"],["খ","∠AOB কত?","2×40°=80°"],["গ","AB ব্যাস হলে ∠ACB কত?","অর্ধবৃত্তস্থ কোণ=90°"],["ঘ","বহিঃস্থ P থেকে PA, PB স্পর্শক ও ∠APB=50° হলে ∠AOB কত?","360°−90°−90°−50°=130°"]]]},
+9:{s:[["sin30°+cos60° এর মান কত?","1","1/2+1/2=1।"]],c:["sinθ=3/5, θ সূক্ষ্মকোণ",[["ক","cosθ এর মান কত?","4/5"],["খ","tanθ এর মান কত?","3/4"],["গ","sinθ+cosθ এর মান কত?","3/5+4/5=7/5"],["ঘ","sec²θ−tan²θ এর মান যাচাই করো।","25/16−9/16=1"]]]},
+11:{s:[["x:y=3:4 এবং y:z=2:3 হলে x:z কত?","1:2","x:y=6:8, y:z=8:12; তাই x:z=6:12=1:2।"]],c:["ত্রিভুজের বাহুর অনুপাত 3:4:5 এবং পরিসীমা 36 সেমি",[["ক","বাহু তিনটির দৈর্ঘ্য কত?","9, 12, 15 সেমি"],["খ","ত্রিভুজটি কী ধরনের?","9²+12²=15², তাই সমকোণী"],["গ","ক্ষেত্রফল কত?","½×9×12=54 বর্গ সেমি"],["ঘ","বৃহত্তম ও ক্ষুদ্রতম বাহুর অনুপাত কত?","15:9=5:3"]]]},
+16:{s:[["ঘনকের এক ধার 5 সেমি হলে আয়তন কত ঘন সেমি?","125","5³=125।"]],c:["আয়তাকার ঘনবস্তুর দৈর্ঘ্য 12, প্রস্থ 4, উচ্চতা 3 সেমি",[["ক","আয়তন কত?","12×4×3=144 ঘন সেমি"],["খ","সমগ্রতলের ক্ষেত্রফল কত?","2(48+12+36)=192 বর্গ সেমি"],["গ","কর্ণের দৈর্ঘ্য কত?","√(144+16+9)=13 সেমি"],["ঘ","সমান আয়তনের ঘনকের ধার কত?","∛144≈5.24 সেমি"]]]},
+17:{s:[["5, 8, 12, 5, 10 এর গড় কত?","8","(5+8+12+5+10)÷5=40÷5=8।"]],c:["উপাত্ত: 2, 4, 4, 6, 9",[["ক","গড় কত?","25÷5=5"],["খ","মধ্যক কত?","মাঝের পদ=4"],["গ","প্রচুরক কত?","সবচেয়ে বেশিবার এসেছে 4"],["ঘ","প্রতিটি মান 2 করে বাড়ালে নতুন গড় কত?","5+2=7"]]]}};
+const LV=[["🌱","বেসিক"],["🌱","বেসিক"],["⚔️","মিডিয়াম"],["⚔️","মিডিয়াম"],["🏆","বোর্ড লেভেল"]];
+const bn=s=>String(s).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+const E=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const nz=s=>String(s).replace(/[০-৯]/g,d=>"০১২৩৪৫৬৭৮৯".indexOf(d)).replace(/[−–]/g,"-").replace(/[\s°]|সেমি|টাকা|ডিগ্রি/g,"").toLowerCase();
+const num=s=>{const m=s.match(/^(-?\d+(?:\.\d+)?)(?:\/(\d+(?:\.\d+)?))?$/);return m?m[1]/(m[2]||1):NaN};
+const eq=(a,b)=>{a=nz(a);b=nz(b);if(a==b)return 1;const x=num(a),y=num(b);return isFinite(x)&&isFinite(y)&&Math.abs(x-y)<1e-6};
+let S={stars:{},xp:0};try{const j=JSON.parse(localStorage.getItem("mq2"));if(j)S=j}catch(e){}
+let U=null,db=null,me={id:null,name:"",email:null},EX=[],ADM=false,V="h",G;
+const save=()=>{try{localStorage.setItem("mq2",JSON.stringify(S))}catch(e){}window.FB&&FB.save({stars:S.stars,xp:S.xp})};
+const app=document.getElementById("app");
+const mk=c=>{const x=X[c.n]||{};return[...c.q.map((q,k)=>({t:"m",q,l:LV[k]})),...(x.s||[]).map(q=>({t:"s",q,l:["✍️","সংক্ষিপ্ত-উত্তর"]})),...(x.c?[{t:"c",q:x.c,l:["📝","সৃজনশীল প্রশ্ন"]}]:[]),...EX.filter(e=>e.ch==c.n).map(e=>e.t=="s"?{t:"s",q:[e.q,e.a,e.x||""],l:["🆕","নতুন প্রশ্ন"]}:{t:"m",q:[e.q,e.a,...(e.w||["","",""]),e.x||""],l:["🆕","নতুন প্রশ্ন"]})]};
+function home(){V="h";const tot=Object.values(S.stars).reduce((a,b)=>a+b,0);
+app.innerHTML=`<div class="box hero"><h1>🧮 গণিত অ্যাডভেঞ্চার</h1><p>বেসিক থেকে SSC/দাখিল ২০২৭ বোর্ড লেভেল</p><span>⭐ ${bn(tot)} / ${bn(D.length*3)}</span> <span>XP ${bn(S.xp)} · ${rank()}</span>${ADM?`<button class="go h" onclick="adm()">⚙️ অ্যাডমিন</button>`:""}</div><p class="who">${me.id?"👤 "+E(me.name||"তুমি")+(me.email?" · "+E(me.email):"")+' · সেভ হচ্ছে <button class="go h" onclick="FB.logout()">লগআউট</button>':'<button class="go" onclick="FB.login()">🔑 Google দিয়ে লগইন</button> স্কোর সেভ হবে'}</p><div class="grid">`+
+D.map((c,i)=>`<button class="box ch" onclick="play(${i})"><i>${c.e}</i><small>অধ্যায় ${bn(c.n)} · ${bn(mk(c).length)}টি</small><b>${c.t}</b><span>${[0,1,2].map(k=>(S.stars[c.n]||0)>k?"⭐":"☆").join("")}</span></button>`).join("")+`</div>`;scrollTo(0,0)}
+function play(i){V="p";G={c:D[i],qs:mk(D[i]),i:0,hp:3,ok:0,lock:0};ask()}
+function ask(){const it=G.qs[G.i],n=G.qs.length;G.lock=0;
+let h=`<div class="top"><button class="box x" onclick="home()" aria-label="ফিরে যাও">✕</button><div class="bar"><u style="width:${G.i/n*100}%"></u></div><span>${"❤️".repeat(G.hp)}</span></div><div class="chip">${it.l[0]} ${it.l[1]} · ${bn(G.i+1)}/${bn(n)}</div>`;
+if(it.t=="m"){const[t,a,b,c,d]=it.q;G.o=sh([[a,1],[b,0],[c,0],[d,0]]);h+=`<div class="box q"><h2>${E(bn(t))}</h2></div>`+G.o.map((o,j)=>`<button class="box op" onclick="pick(${j})"><em>${"কখগঘ"[j]}</em>${E(bn(o[0]))}</button>`).join("")}
+else if(it.t=="s")h+=`<div class="box q"><h2>${E(bn(it.q[0]))}</h2><input id="in" class="in" placeholder="উত্তর লেখো" autocomplete="off" onkeydown="event.key=='Enter'&&sub()"><button class="go" style="margin-top:12px" onclick="sub()">জমা দাও</button></div>`;
+else{G.cp=0;G.cd=0;h+=`<div class="box q"><h2>${E(bn(it.q[0]))}</h2></div>`+it.q[1].map((p,j)=>`<div class="box q cq"><b>${p[0]}) ${E(bn(p[1]))}</b><div id="p${j}"><button class="go h" onclick="rev(${j})">উত্তর দেখো</button></div></div>`).join("")}
+app.innerHTML=h+`<div id="fb"></div>`;scrollTo(0,0)}
+function fb(k,t,e,last){const f=document.getElementById("fb");f.innerHTML=`<div class="box fb ${k}"><b>${t}</b><p>${E(bn(e))}</p><button class="go" onclick="next()">${last?"ফলাফল দেখো":"পরের প্রশ্ন"}</button></div>`;f.scrollIntoView({behavior:"smooth",block:"nearest"})}
+function fin(r,e){G.lock=1;r?(G.ok++,G.st=(G.st||0)+1):(G.hp--,G.st=0);fx(r);fb(r?"g":"r",r?"🎉 সঠিক!"+(G.st>1?" 🔥 "+bn(G.st)+" কম্বো":""):"😅 ভুল হয়েছে",e,G.i==G.qs.length-1||G.hp<1)}
+function pick(j){if(G.lock)return;document.querySelectorAll(".op").forEach((b,k)=>{b.disabled=true;if(G.o[k][1])b.classList.add("ok");else if(k==j)b.classList.add("bad")});fin(G.o[j][1],G.qs[G.i].q[5])}
+function sub(){if(G.lock)return;const v=document.getElementById("in");if(!v.value.trim())return;v.disabled=true;const q=G.qs[G.i].q;fin(eq(v.value,q[1]),"সঠিক উত্তর: "+q[1]+"। "+q[2])}
+function rev(j){document.getElementById("p"+j).innerHTML=`<div class="ans">${E(bn(G.qs[G.i].q[1][j][2]))}</div><button class="go" onclick="sc(${j},1)">✅ পেরেছি</button> <button class="go h" onclick="sc(${j},0)">❌ পারিনি</button>`}
+function sc(j,v){const w=document.getElementById("p"+j);w.querySelectorAll("button").forEach(b=>b.remove());w.insertAdjacentHTML("beforeend",v?"<p>✅ পেরেছ</p>":"<p>❌ আবার দেখে নিও</p>");G.cp+=v;if(++G.cd==G.qs[G.i].q[1].length){G.ok+=G.cp/G.cd;fb(G.cp==G.cd?"g":"r","📝 "+bn(G.cp)+"/"+bn(G.cd)+" অংশ পেরেছ","সৃজনশীলে ক-খ জ্ঞান ও অনুধাবন, গ-ঘ প্রয়োগ ও উচ্চতর দক্ষতার অংশ।",G.i==G.qs.length-1)}}
+function next(){G.i++;(G.i>=G.qs.length||G.hp<1)?end():ask()}
+function end(){const r=G.ok/G.qs.length,s=r>=.9?3:r>=.7?2:r>=.5?1:0;S.stars[G.c.n]=Math.max(S.stars[G.c.n]||0,s);S.xp+=Math.round(G.ok*10);save();
+const m=["আবার চেষ্টা করো, বইয়ের অনুশীলনী একবার দেখে নাও 📖","ভালো শুরু! আরেকবার খেলে স্টার বাড়াও","দারুণ! আর একটু হলেই পুরো নম্বর","অসাধারণ! এই অধ্যায়ে তুমি বোর্ড-প্রস্তুত 💪"][s];
+app.innerHTML=`<div class="box end"><h2>${G.c.t}</h2><div class="st">${[0,1,2].map(k=>s>k?"⭐":"☆").join("")}</div><p><b>${bn(Math.round(G.ok*10)/10)}/${bn(G.qs.length)}</b> · ${G.hp<1?"হার্ট শেষ 💔":"❤️ "+bn(G.hp)+"টি বাকি"}</p><p>${m}</p><button class="go" onclick="play(${D.indexOf(G.c)})">আবার খেলো</button><button class="go h" onclick="home()">সব অধ্যায়</button></div>`}
+async function adm(){V="a";const sc=await FB.scores();
+app.innerHTML=`<div class="top"><button class="box x" onclick="home()" aria-label="ফিরে যাও">✕</button><h2>⚙️ অ্যাডমিন</h2></div><div class="box q"><b>খেলোয়াড় (${bn(sc.length)})</b>`+sc.map(d=>{const v=d,t=Object.values(v.stars||{}).reduce((a,b)=>a+b,0);return`<p class="row"><span>${E(v.name||"অজানা")} · ⭐${bn(t)} · XP ${bn(v.xp||0)}</span><button class="go h" onclick="rs('${d.id}')">রিসেট</button></p>`}).join("")+`</div><div class="box q"><b>নতুন প্রশ্ন যোগ করো</b><br><select id="ac">${D.map(c=>`<option value="${c.n}">${E(c.t)}</option>`).join("")}</select><select id="at"><option value="m">MCQ</option><option value="s">সংক্ষিপ্ত (লিখে উত্তর)</option></select><input id="aq" class="in" placeholder="প্রশ্ন"><input id="aa" class="in" placeholder="সঠিক উত্তর"><input id="aw" class="in" placeholder="ভুল অপশন ৩টি, কমা দিয়ে (শুধু MCQ)"><input id="ax" class="in" placeholder="ব্যাখ্যা"><button class="go" style="margin-top:12px" onclick="addq()">যোগ করো</button></div><div class="box q"><b>যোগ করা প্রশ্ন (${bn(EX.length)})</b>`+EX.map(e=>`<p class="row"><span>${E(bn(e.q))}</span><button class="go h" onclick="dq('${E(e.id)}')">মুছো</button></p>`).join("")+`</div>`}
+async function addq(){const g=i=>document.getElementById(i).value.trim(),t=g("at"),w=g("aw").split(",").map(x=>x.trim()).filter(Boolean);if(!g("aq")||!g("aa")||(t=="m"&&w.length!=3)){return}
+await FB.add({ch:+g("ac"),t,q:g("aq"),a:g("aa"),w:t=="m"?w:[],x:g("ax")});adm()}
+async function dq(id){await FB.del(id);adm()}
+async function rs(id){await FB.reset(id);adm()}
+home();
+const rank=()=>["নবিশ 🌱","শিক্ষার্থী 📘","গণিত-যোদ্ধা ⚔️","বোর্ড-বস 🏆","গণিত-সম্রাট 👑"][[0,100,300,600,1000].filter(x=>S.xp>=x).length-1];
+function onAuth(u,a,st){me=u||{id:null,name:"",email:null};ADM=a;if(st){Object.entries(st.stars||{}).forEach(([k,v])=>S.stars[k]=Math.max(S.stars[k]||0,v));S.xp=Math.max(S.xp||0,st.xp||0)}if(V=="h")home()}
+function onQs(a){EX=a;if(V=="a")adm();else if(V=="h")home()}
+function fx(ok){try{const a=new(window.AudioContext||webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.type=ok?"triangle":"sawtooth";o.frequency.setValueAtTime(ok?660:180,a.currentTime);if(ok)o.frequency.setValueAtTime(880,a.currentTime+.1);g.gain.setValueAtTime(.15,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.3);o.start();o.stop(a.currentTime+.3)}catch(e){}
+navigator.vibrate&&navigator.vibrate(ok?30:[60,40,60]);if(ok)for(let i=0;i<14;i++){const p=document.createElement("i");p.className="cf";p.textContent=["⭐","✨","🎉","🔥"][i%4];p.style.left=10+Math.random()*80+"%";p.style.animationDelay=Math.random()*.4+"s";document.body.append(p);setTimeout(()=>p.remove(),1500)}}
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script><script type="module">
+import cfg from "./firebase-config.js";
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import{getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import{getFirestore,doc,getDoc,setDoc,deleteDoc,collection,getDocs,addDoc,onSnapshot}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const ADMIN="mylifeisnomore123@gmail.com";
+const au=getAuth(initializeApp(cfg)),fs=getFirestore(au.app);
+window.FB={
+login:()=>signInWithPopup(au,new GoogleAuthProvider()).catch(()=>{}),
+logout:()=>signOut(au),
+save:s=>au.currentUser&&setDoc(doc(fs,"scores",au.currentUser.uid),{...s,name:au.currentUser.displayName||"",t:Date.now()}).catch(()=>{}),
+scores:async()=>(await getDocs(collection(fs,"scores"))).docs.map(d=>({id:d.id,...d.data()})),
+add:q=>addDoc(collection(fs,"questions"),q),
+del:id=>deleteDoc(doc(fs,"questions",id)),
+reset:id=>deleteDoc(doc(fs,"scores",id))};
+onAuthStateChanged(au,async u=>{let st=null;if(u)try{const d=await getDoc(doc(fs,"scores",u.uid));if(d.exists())st=d.data()}catch(e){}
+window.onAuth(u&&{id:u.uid,name:u.displayName,email:u.email},!!u&&u.email===ADMIN&&u.emailVerified,st)});
+onSnapshot(collection(fs,"questions"),s=>window.onQs(s.docs.map(d=>({id:d.id,...d.data()}))),()=>{});
+</script>
+</body></html>
