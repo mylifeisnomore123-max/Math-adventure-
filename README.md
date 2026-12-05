@@ -8,7 +8,7 @@
 3. **Build → Firestore Database → Create database** (production mode, নিকটতম region)।
 4. **Project settings → Your apps → Web (</>)** → অ্যাপ রেজিস্টার করে `firebaseConfig` কপি করুন।
 5. `firebase-config.js` ফাইলে সেই মানগুলো বসান।
-6. `.firebaserc` এবং `.github/workflows/deploy.yml` এ `project-d394265b-84d6-4331-84c` বদলে আপনার Project ID দিন।
+6. `.firebaserc` এবং `.github/workflows/deploy.yml` এ `math-adventure-4d11c` বদলে আপনার Project ID দিন।
 
 ## ২. কম্পিউটারে ডিপ্লয় (Node.js লাগবে)
 ```
@@ -16,7 +16,7 @@ npm i -g firebase-tools
 firebase login
 firebase deploy --only hosting,firestore:rules
 ```
-শেষে `https://project-d394265b-84d6-4331-84c.web.app` লিংকে গেম চালু হবে।
+শেষে `https://math-adventure-4d11c.web.app` লিংকে গেম চালু হবে।
 
 ## ৩. GitHub
 ```

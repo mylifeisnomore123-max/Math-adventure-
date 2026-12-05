@@ -1,10 +1,10 @@
 export default {
-  apiKey: "AIzaSyCZ7_qFmPVCdSJ1FlLrlfTfuYtkeFa5Od8",
-  authDomain: "project-d394265b-84d6-4331-84c.firebaseapp.com",
-  databaseURL: "https://project-d394265b-84d6-4331-84c-default-rtdb.firebaseio.com",
-  projectId: "project-d394265b-84d6-4331-84c",
-  storageBucket: "project-d394265b-84d6-4331-84c.firebasestorage.app",
-  messagingSenderId: "644428448303",
-  appId: "1:644428448303:web:50078bd0c65e1171c77cda",
-  measurementId: "G-2ED23JN5GC"
+  apiKey: "AIzaSyBIMbuNbIupEl3sIvSRpfC8lENX0XwzZ-k",
+  authDomain: "math-adventure-4d11c.firebaseapp.com",
+  databaseURL: "https://math-adventure-4d11c-default-rtdb.firebaseio.com",
+  projectId: "math-adventure-4d11c",
+  storageBucket: "math-adventure-4d11c.firebasestorage.app",
+  messagingSenderId: "503552772047",
+  appId: "1:503552772047:web:df90b2cc9064fb18e4b4ba",
+  measurementId: "G-GZCZC2CZT1"
 };
