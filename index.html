@@ -158,7 +158,7 @@ await FB.add({ch:+g("ac"),t,q:g("aq"),a:g("aa"),w:t=="m"?w:[],x:g("ax")});adm()}
 async function dq(id){await FB.del(id);adm()}
 async function rs(id){await FB.reset(id);adm()}
 home();
-const rank=()=>["নবিশ 🌱","শিক্ষার্থী 📘","গণিত-যোদ্ধা ⚔️","বোর্ড-বস 🏆","গণিত-সম্রাট 👑"][[0,100,300,600,1000].filter(x=>S.xp>=x).length-1];
+function rank(){return ["নবিশ 🌱","শিক্ষার্থী 📘","গণিত-যোদ্ধা ⚔️","বোর্ড-বস 🏆","গণিত-সম্রাট 👑"][[0,100,300,600,1000].filter(x=>S.xp>=x).length-1]}
 function onAuth(u,a,st){me=u||{id:null,name:"",email:null};ADM=a;if(st){Object.entries(st.stars||{}).forEach(([k,v])=>S.stars[k]=Math.max(S.stars[k]||0,v));S.xp=Math.max(S.xp||0,st.xp||0)}if(V=="h")home()}
 function onQs(a){EX=a;if(V=="a")adm();else if(V=="h")home()}
 function fx(ok){try{const a=new(window.AudioContext||webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.type=ok?"triangle":"sawtooth";o.frequency.setValueAtTime(ok?660:180,a.currentTime);if(ok)o.frequency.setValueAtTime(880,a.currentTime+.1);g.gain.setValueAtTime(.15,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.3);o.start();o.stop(a.currentTime+.3)}catch(e){}
